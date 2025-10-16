@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Love</title>
+    <link rel="stylesheet" href="style.css"> 
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/gsap.min.js"></script>
+    
+    <style>
+        /* CSS để canvas 3D chiếm toàn màn hình */
+        body { background-color: #000; overflow: hidden; }
+        h1 { 
+            color: #ff4081 !important; 
+            font-size: 3em; 
+            z-index: 10; 
+            position: absolute; 
+            top: 5%; 
+            left: 50%; 
+            transform: translateX(-50%);
+            margin: 0;
+            user-select: none;
+        }
+        canvas { display: block; }
+    </style>
+</head>
+<body>
+    <h1 id="love-title">Yêu Em ❤️</h1>
+    
+    <script src="heart-script.js"></script> 
+
+    <audio id="background-music" loop autoplay>
+        <source src="assets/Ôi Mất Rìu.mp3" type="audio/mp3">
+    </audio>
+    <script>
+        // Logic phát nhạc khi có tương tác (vì trình duyệt chặn autoplay)
+        document.addEventListener('click', function() {
+            document.getElementById('background-music').play().catch(e => console.log("Lỗi phát nhạc:", e));
+        }, { once: true });
+    </script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chúc mừng 20-10</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="initial-page" class="page active">
+        <h1>Tặng nè</h1>
+        <img id="bunny-image" src="assets/thotrang.png" alt="Quà tặng" onclick="showFlowerPage()">
+        <p class="instruction">Chạm vào ảnh</p>
+    </div>
+
+    <div id="flower-page" class="page">
+        <h1 class="centered-text">Chúc mừng ngày phụ nữ Việt Nam 20-10</h1>
+        <img id="flower-image" src="assets/flowers.png" alt="Bó hoa" onclick="showNextFlowerMessage()">
+    </div>
+
+    <div id="message-modal" class="modal">
+        <div class="modal-content">
+            <h2>Gửi em ❤️</h2>
+            <p id="typed-message"></p>
+            <button onclick="closeModal()">Chạm vào bó hoa nhé em!</button>
+        </div>
+    </div>
+    
+    <div id="flower-messages">
+        </div>
+
+    <script src="script.js"></script>
+    <div id="running-photos-container">
+        </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+</body>
+</html>
